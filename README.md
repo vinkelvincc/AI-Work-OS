@@ -1,40 +1,35 @@
-# AI Work OS V2.0 Beta 1
+# AI Work OS
 
-个人 AI 协同工作系统 | Portable AI Workspace OS
+一套可复制的中文工作规则，供 ChatGPT、dot 和 Codex 协作。适合经常需要换对话、换工具、交接文件的人。可以只用一个助手，也可以在已有工作台中选用其中一部分。
 
-AI Work OS 是一套可迁移的 AI 工作协议与技能源文件，旨在减少重复工作、保护模型额度、统一任务管理，并让 ChatGPT、Dot 和支持技能的环境共享工作流程。
+**V2.0 Beta 2**　常规工作默认继续，模型选择只作提醒。需要额外费用、现有能力无法可靠完成或你要求事前确认时，暂停受影响的步骤。发布、授权、删改原件等操作继续遵守各自的权限边界。
 
-## 核心功能
-- 双向模型分流：简单任务优先 Instant；确认高级模型且任务简单时先提示降档；复杂阶段结束提醒复位。
-- 独立数据中心：使用自己的 Google Drive，按需创建业务目录。
-- 任务总表与动态总控：唯一任务编号、状态、成果链接、下一步、异常检查。
-- 六项技能：任务分流、任务交接、深度检索、电商分析、商业报告、技术开发。
-- 跨对话恢复与交接：按任务编号恢复，避免重复执行。
-- 权限保护：未经确认不购买额度、不调用收费 API、不创建定时任务、不外发资料。
+## 先试一次，约三分钟
 
-## 快速部署
-1. 点击本仓库 Code → Download ZIP，解压。
-2. 在自己的 ChatGPT 新对话中上传 [SKILL.md](skills/ai-work-os/SKILL.md) 与 [deployment.md](skills/ai-work-os/references/deployment.md)。
-3. 复制 [一键部署指令](一键部署指令.txt) 并发送。
-4. 按提示连接自己的 Google Drive，确认必要权限；手动完成无法自动设置的客户端配置。
-5. 核对实际创建的文件链接、任务表和验收结果。
+1. 打开[模拟交接](examples/试用.md)，把其中的虚构任务和测试指令一起复制给助手。
+2. 看它能否找到正确的工作稿，识别还没获批的事项，并区分已完成和待确认。
+3. 用同一任务再问“继续”，检查它有没有把上一次的审阅变成执行。
 
-支持技能的环境可按其官方安装方式导入整个 skills/ai-work-os 目录；本项目不假定通用安装路径。
+试用无须提供账号、真实文件或云盘权限。
 
-## 快捷口令
-| 口令 | 功能 |
+## 选择适合自己的用法
+
+| 目标 | 从这里开始 |
 |---|---|
-| 总控 | 查看待办及异常 |
-| 新任务 | 查重并登记 |
-| 继续 | 恢复指定任务 |
-| 交接 | 保存成果与下一步 |
-| 归档 | 标记归档，保留原始资料 |
+| 只想复制指令 | [用户偏好、全局规则、三端指令和四类项目](templates/指令.md) |
+| 想自己管理任务 | [空白任务表](templates/tasks.csv)、[交接单](templates/交接.md) |
+| 对比五个工作日的效果 | [观察与复盘](templates/复盘.md) |
+| 查看技能及部署方法 | [技能入口](skills/ai-work-os/SKILL.md)、[部署规范](skills/ai-work-os/references/deployment.md) |
+| 在自有环境部署 | 下载仓库 ZIP，审阅内容后使用[部署指令](一键部署指令.txt) |
 
-## Beta 限制
-本项目是部署协议和技能源文件，不是后台服务或全自动安装程序。云端读写、Projects、Dot 和原生技能安装取决于目标账户能力；模型档位识别及额度节省不能保证，客户端级零消耗拦截不受支持。尚未完成独立账户安装验收。不要上传密钥或私人任务记录。部署包免费下载，平台订阅和使用费用另计。
+从已有版本升级时先备份原配置。只替换选定的规则，既有任务编号、成果、审批记录和共享范围都保留。旧版见仓库历史。
+
+## 一条任务如何接续
+
+任务表保存当前行动。交接单记录每次变化、来源和上一版。成果原件说明实际内容。审批记录决定可以发布或交付的范围。四者有差异时，先标明哪一项受影响，再推进可以独立完成的部分。
+
+仓库提供文档、空白表和技能说明。连接、跨设备写回和自动化能力依赖使用者自己的环境。不会因为下载文件就创建服务或获得其他账户权限。个人副本请放在自己的私有目录。发起公开反馈前，请去掉身份、内部数字、真实链接、原始对话及凭据。
 
 ## English
-AI Work OS is a portable workflow specification and skill source package for model routing, quota protection, task tracking, reusable workflows and handoffs. Download the repository ZIP via Code → Download ZIP, extract it, upload SKILL.md and deployment.md to a new ChatGPT conversation, and ask it to install AI Work OS V2.0 Beta 1 using your own authorized storage. Verify actual created resources and manually configure unsupported client settings. No paid API calls, scheduled tasks or external sharing without approval. This beta is not a verified native installer or a background service. Model detection, quota savings and cross-account deployment remain unverified.
 
-## Feedback
-请通过 Issues 反馈安装环境、失败步骤、验收结果及改进建议。请勿提交个人数据、密钥或私有云端链接。
+Try the fictional handoff first. Add only the instructions that fit your environment. The templates use your own storage and require no credentials for the demo. Check access, version history and approvals before writing. This repository contains no running background service.
